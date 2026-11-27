@@ -259,8 +259,31 @@ export const softSkillsList = [
 
 export const projects = [
   {
-    id: "skill-bridge",
+    id: "safar-on",
     number: "01",
+    badge: "Live Client Project",
+    title: "SafarOn",
+    description:
+      "A modern travel and ride-booking application designed to deliver a seamless and convenient mobility experience. Built with Flutter and Dart, it integrates real-time location tracking, interactive maps, ride booking, Firebase-powered services, push notifications, and secure payment processing through Razorpay. The application combines intuitive UI, location-based functionality, and efficient booking workflows to simplify everyday travel.",
+    techTags: [
+      "Flutter",
+      "Dart",
+      "Firebase",
+      "Cloud Firestore",
+      "Firebase Cloud Messaging (FCM)",
+      "Razorpay",
+      "OpenStreetMap",
+      "Google Geocoding API",
+    ],
+    links: {
+      github: "",
+      demo: "https://play.google.com/store/apps/details?id=com.safaron.app",
+    },
+    isFlagship: false,
+  },
+  {
+    id: "skill-bridge",
+    number: "02",
     badge: "🚀 Flagship Project",
     title: "Skill Bridge (SkillBright)",
     description:
@@ -281,7 +304,7 @@ export const projects = [
   },
   {
     id: "kusinara",
-    number: "02",
+    number: "03",
     badge: "🌟 Live Client Project",
     title: "Kusinara Organization Platform",
     description:
@@ -302,7 +325,7 @@ export const projects = [
   },
   {
     id: "portfolio-website",
-    number: "03",
+    number: "04",
     badge: "✨ Featured Project",
     title: "Portfolio",
     description:
@@ -365,7 +388,7 @@ export const educationList = [
     fullDegree: "Bachelor of Technology in Computer Science and Engineering",
     institution: "VNS Group of Institutions (RGPV)",
     duration: "2023 – 2027",
-    score: "6.30 / 10",
+    score: "6.75 / 10",
     scoreLabel: "CGPA",
     location: "Bhopal, MP",
     badge: "Undergraduate",
