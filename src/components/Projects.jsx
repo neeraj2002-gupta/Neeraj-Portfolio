@@ -85,6 +85,19 @@ const ProjectCard = ({ project, aosDelay }) => (
             {project.links.demo.startsWith('http') ? 'Live Demo' : 'Explore'}
           </a>
         )}
+
+        {/* LinkedIn Post */}
+        {project.links.linkedin && (
+          <a
+            href={project.links.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#ff2a2a] text-white text-sm font-semibold hover:bg-red-600 hover:shadow-[0_0_20px_rgba(255,42,42,0.4)] transition-all duration-300"
+          >
+            <ExternalLinkIcon />
+            LinkedIn Post
+          </a>
+        )}
       </div>
     </div>
   </div>

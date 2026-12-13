@@ -282,8 +282,32 @@ export const projects = [
     isFlagship: false,
   },
   {
-    id: "skill-bridge",
+    id: "akash-ai",
     number: "02",
+    badge: "FEATURED AI PROJECT",
+    title: "Akash AI – Personal AI Voice Assistant",
+    description:
+      "Akash AI is a personal AI-powered voice assistant built with Python, designed to interact through natural speech, answer queries using a locally running large language model, and perform desktop automation tasks. It integrates speech recognition, natural text-to-speech, Ollama-based LLM processing, and desktop automation to deliver a hands-free AI assistant experience.",
+    techTags: [
+      "Python",
+      "Ollama",
+      "Qwen",
+      "FastAPI",
+      "React",
+      "Vite",
+      "Speech Recognition",
+      "Edge TTS",
+      "PyAutoGUI",
+    ],
+    links: {
+      github: "https://github.com/neeraj2002-gupta/Akash-AI-Voice-Assistant.git",
+      linkedin: "https://lnkd.in/p/gV299H7J",
+    },
+    isFlagship: true,
+  },
+  {
+    id: "skill-bridge",
+    number: "03",
     badge: "🚀 Flagship Project",
     title: "Skill Bridge (SkillBright)",
     description:
@@ -304,7 +328,7 @@ export const projects = [
   },
   {
     id: "kusinara",
-    number: "03",
+    number: "04",
     badge: "🌟 Live Client Project",
     title: "Kusinara Organization Platform",
     description:
@@ -325,7 +349,7 @@ export const projects = [
   },
   {
     id: "portfolio-website",
-    number: "04",
+    number: "05",
     badge: "✨ Featured Project",
     title: "Portfolio",
     description:
